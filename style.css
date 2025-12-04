@@ -1,0 +1,155 @@
+/*
+ * Disc Golf Course Project - Style Guide Implementation
+ */
+:root {
+    /* Color Palette Variables */
+    --primary-color: #96CADA;      /* Light Blue */
+    --secondary-color: #023554;    /* Prussian Blue */
+    --accent1-color: #408251;      /* Sea Green */
+    --accent2-color: #F3C234;      /* Saffron */
+    --tertiary-color: #B75139;     /* Jasper */
+    --light-text-color: #FFFFFF;
+}
+
+/* ------------------ GLOBAL STYLES ------------------ */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--primary-color); 
+    color: var(--secondary-color);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* ------------------ HEADER AND FOOTER ------------------ */
+
+header {
+    background-color: var(--secondary-color);
+    color: var(--light-text-color);
+    padding: 10px 0;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0 0 0 15px;
+    color: var(--light-text-color);
+}
+
+.logo-image {
+    width: 60px;
+    height: auto;
+    border: 3px solid var(--accent2-color); 
+    border-radius: 50%; 
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background-color: var(--tertiary-color); 
+    margin: 10px 0;
+}
+
+footer {
+    background-color: var(--secondary-color);
+    color: var(--light-text-color);
+    padding: 15px 0;
+    margin-top: 30px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* ------------------ HOMEPAGE SPECIFIC (index.html) ------------------ */
+
+.card-grid {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 0;
+}
+
+.card {
+    background-color: var(--accent1-color); 
+    color: var(--light-text-color);
+    padding: 20px;
+    margin: 10px;
+    flex-basis: 30%; 
+    text-align: center;
+    border: 5px solid var(--accent2-color); 
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* ------------------ GALLERY STYLES (holes.html & discgolf.html) ------------------ */
+
+.two-column-layout {
+    display: flex;
+    gap: 20px; 
+    padding: 30px 0;
+}
+
+.content-box {
+    flex: 1; 
+    background-color: var(--accent2-color); 
+    color: var(--secondary-color);
+    padding: 20px;
+    border: 2px solid var(--tertiary-color); 
+}
+
+.image-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.hole-photo {
+    margin: 0;
+    padding: 10px;
+    border: 3px solid var(--accent1-color); 
+    background-color: var(--light-text-color); 
+    text-align: center;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.hole-photo img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid var(--secondary-color);
+}
+
+.hole-photo figcaption {
+    margin-top: 8px;
+    font-weight: bold;
+    color: var(--secondary-color); 
+}
+
+/* Styling for the new Navigation Bar */
+nav {
+    text-align: center;
+    padding: 10px 0;
+}
+
+.nav-links a {
+    color: var(--secondary-color); /* Prussian Blue text */
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0 10px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--accent2-color); /* Saffron on hover */
+    text-decoration: underline;
+}
